@@ -1,0 +1,10 @@
+{
+  "compiler": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe",
+  "format": "PE .NET Framework AnyCPU Windows GUI",
+  "version": "1.2.0.0",
+  "launcherVerifyExitCode": 0,
+  "gamePayloadUnchanged": true,
+  "signed": false,
+  "nortonTested": false,
+  "browserLaunchAutomated": false
+}

@@ -1,0 +1,5 @@
+{
+  "tool": "image_gen integrada",
+  "prompt": "Create one photorealistic gothic adventure game sprite, full body single sinister medieval monk, upright walking slowly in three-quarter view, coarse dark charcoal brown heavy wool habit with deep hood. Face COMPLETELY concealed inside black shadow of hood: no visible eyes, skin, nose, mouth, skull or glowing eyes. Arms tucked into sleeves, subtle amber rim light from torchlight left, pale cool rim right, long draped robe reaching floor, fine realistic cloth folds. Isolated transparent background, no environment, no floor, no text, no props, no border. Tall portrait composition with full robe visible and generous transparent margin. Ominous restrained human silhouette, not a monster. Asset will be composited into realistic dark stone corridors.",
+  "asset": "assets/effects/monk.png"
+}

@@ -1,0 +1,24 @@
+{
+  "launch": "file://, sem servidor e sem executavel do jogo",
+  "routeCommands": 230,
+  "rooms": 24,
+  "won": 1,
+  "saveExport": "JSON exibido, validado e usado para importar",
+  "saveLocal": "restaurado pelo botao Carregar",
+  "import": "JSON selecionado e restaurado",
+  "continue": "restaurado depois de recarregar a pagina",
+  "soundRMS": 0.011886507937591375,
+  "fps": 58.177646673215236,
+  "httpRequests": [],
+  "animations": {
+    "stats": {
+      "cloudFrames": 264,
+      "treeFrames": 264,
+      "portalFrames": 170,
+      "monkFrames": 182
+    },
+    "appearances": 9,
+    "monkLoaded": true
+  },
+  "errors": []
+}
